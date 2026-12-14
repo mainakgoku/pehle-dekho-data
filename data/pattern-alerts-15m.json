@@ -1,19 +1,469 @@
 {
- "generated": "2026-12-11T19:58:55.889420Z",
+ "generated": "2026-12-14T19:53:09.049054Z",
  "timeframe": "15m",
  "label": "15-minute",
  "scanned": 520,
  "failed": 5,
  "alerts": [
   {
-   "tk": "MGL",
+   "tk": "WHIRLPOOL",
    "pattern": "Breakout above range",
    "side": "bullish",
    "confidence": "fresh",
-   "note": "closed above the range high of 1078.70",
+   "note": "closed above the range high of 828.00",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": true
+  },
+  {
+   "tk": "BANCOINDIA",
+   "pattern": "Double bottom",
+   "side": "bullish",
+   "confidence": "possible",
+   "note": "two lows near 778.55 with a bounce between",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": true
+  },
+  {
+   "tk": "FACT",
+   "pattern": "Double bottom",
+   "side": "bullish",
+   "confidence": "possible",
+   "note": "two lows near 795.90 with a bounce between",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": true
+  },
+  {
+   "tk": "GLAND",
+   "pattern": "Double bottom",
+   "side": "bullish",
+   "confidence": "possible",
+   "note": "two lows near 3262.00 with a bounce between",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": true
+  },
+  {
+   "tk": "HDBFS",
+   "pattern": "Double top",
+   "side": "bearish",
+   "confidence": "possible",
+   "note": "two highs near 524.90 with a dip between",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": true
+  },
+  {
+   "tk": "NBCC",
+   "pattern": "Double top",
+   "side": "bearish",
+   "confidence": "possible",
+   "note": "two highs near 76.41 with a dip between",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": true
+  },
+  {
+   "tk": "SRF",
+   "pattern": "Double bottom",
+   "side": "bullish",
+   "confidence": "possible",
+   "note": "two lows near 2598.20 with a bounce between",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": true
+  },
+  {
+   "tk": "TVSMOTOR",
+   "pattern": "Double bottom",
+   "side": "bullish",
+   "confidence": "possible",
+   "note": "two lows near 4274.60 with a bounce between",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": true
+  },
+  {
+   "tk": "BAJAJ-AUTO",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 10630.00",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "BAYERCROP",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 3320.00",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "BHARATFORG",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 1911.10",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "MAPMYINDIA",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 743.90",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "CAPLIPOINT",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 2051.00",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "COFORGE",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 2285.30",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "COROMANDEL",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 2037.10",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "DIXON",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 12540.00",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "ELGIEQUIP",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 567.70",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "EMAMILTD",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 406.30",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "EMMVEE",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 247.10",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "ESCORTS",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 2519.00",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "FEDERALBNK",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 349.70",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "FINCABLES",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1179.80",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "FORTIS",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 890.15",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "MEDANTA",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 1539.00",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "GRANULES",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 840.70",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "HDFCAMC",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 2754.60",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "HDFCBANK",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 873.90",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "HONAUT",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 28710.00",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "ICICIBANK",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 1677.20",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "IDBI",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 75.09",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "INDUSTOWER",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 375.65",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "KPITTECH",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 545.05",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "KOTAKBANK",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 520.70",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "LODHA",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 1255.00",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "LUPIN",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 2110.50",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "MCX",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 4116.90",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "NAVINFLUOR",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 11710.00",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "NUVOCO",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 352.85",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "PETRONET",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 344.85",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "POWERGRID",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 267.90",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "RPOWER",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 16.13",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "SUNPHARMA",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 1990.00",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "TEGA",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1547.00",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "TORNTPHARM",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 5085.00",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "WIPRO",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 196.27",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "V2RETAIL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 136.70",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
   },
   {
    "tk": "AAVAS",
@@ -22,617 +472,17 @@
    "confidence": "possible",
    "note": "two lows near 1093.90 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": true
+   "date": "2026-12-14",
+   "new": false
   },
   {
-   "tk": "CGPOWER",
+   "tk": "AEGISLOG",
    "pattern": "Double bottom",
    "side": "bullish",
    "confidence": "possible",
-   "note": "two lows near 783.70 with a bounce between",
+   "note": "two lows near 1345.60 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": true
-  },
-  {
-   "tk": "LICHSGFIN",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 568.15 with a bounce between",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": true
-  },
-  {
-   "tk": "SAGILITY",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 44.42 with a bounce between",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": true
-  },
-  {
-   "tk": "TRIDENT",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 27.08 with a bounce between",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": true
-  },
-  {
-   "tk": "APLAPOLLO",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 1597.30",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "AARTIIND",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 443.95",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "AMBUJACEM",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 366.10",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "AXISBANK",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 1466.40",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "BANKBARODA",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 300.55",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "MAHABANK",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 107.05",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "BATAINDIA",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 605.35",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "BHARATFORG",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 1901.10",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "BRITANNIA",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 4955.00",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "CRAFTSMAN",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 13599.00",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "CYIENT",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 1438.30",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "DLF",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 798.60",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "DRREDDY",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 1369.90",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "ETERNAL",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 407.65",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "NYKAA",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 375.75",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "FORTIS",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 869.55",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "MEDANTA",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 1481.70",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "GESHIP",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 1583.10",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "HDFCAMC",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 2680.00",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "HDFCLIFE",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 589.70",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "HEROMOTOCO",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 5497.00",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "HOMEFIRST",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 928.30",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "IRFC",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 79.90",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "IREDA",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 118.05",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "INFY",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 1205.70",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "INTELLECT",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 551.60",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "INDIGO",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 5805.00",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "JUBLINGREA",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 579.80",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "KPITTECH",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 559.20",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "KAJARIACER",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 1124.80",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "KFINTECH",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 985.00",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "REFEX",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 201.94",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "SENCO",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 292.40",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "LENSKART",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 716.10",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "LODHA",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 1205.00",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "LUPIN",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 2092.00",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "MARICO",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 951.25",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "MINDACORP",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 723.65",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "MPHASIS",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 2404.00",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "MCX",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 4104.90",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "NATCOPHARM",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 810.00",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "NUVOCO",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 362.20",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "OFSS",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 9452.00",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "PATANJALI",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 334.30",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "SJVN",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 52.99",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "SHREECEM",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 24000.00",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "SBIN",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 1140.70",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "SUNTV",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 600.10",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "SYNGENE",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 443.40",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "TMCV",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 426.15",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "TATAPOWER",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 328.00",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "TATATECH",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 689.70",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "RAMCOCEM",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 783.40",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "UNITDSPR",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 1423.00",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "WELSPUNLIV",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 283.85",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "ABFRL",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 36.86 with a bounce between",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "CPPLUS",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 4411.80 with a bounce between",
-   "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -642,17 +492,17 @@
    "confidence": "possible",
    "note": "two highs near 450.60 with a dip between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
-   "tk": "BEML",
-   "pattern": "Double bottom",
-   "side": "bullish",
+   "tk": "BAJAJHLDNG",
+   "pattern": "Double top",
+   "side": "bearish",
    "confidence": "possible",
-   "note": "two lows near 2398.20 with a bounce between",
+   "note": "two highs near 12328.00 with a dip between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -662,7 +512,7 @@
    "confidence": "possible",
    "note": "two lows near 78.94 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -672,17 +522,37 @@
    "confidence": "possible",
    "note": "two highs near 106.19 with a dip between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
-   "tk": "BDL",
+   "tk": "MAHABANK",
    "pattern": "Double bottom",
    "side": "bullish",
    "confidence": "possible",
-   "note": "two lows near 1133.30 with a bounce between",
+   "note": "two lows near 103.68 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "CGPOWER",
+   "pattern": "Double bottom",
+   "side": "bullish",
+   "confidence": "possible",
+   "note": "two lows near 783.70 with a bounce between",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "CANBK",
+   "pattern": "Double bottom",
+   "side": "bullish",
+   "confidence": "possible",
+   "note": "two lows near 131.35 with a bounce between",
+   "timeframe": "15m",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -692,7 +562,7 @@
    "confidence": "possible",
    "note": "two lows near 1088.90 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -702,7 +572,7 @@
    "confidence": "possible",
    "note": "two lows near 34.87 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -712,27 +582,27 @@
    "confidence": "possible",
    "note": "two lows near 1166.20 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
-   "tk": "CUMMINSIND",
+   "tk": "CRAFTSMAN",
    "pattern": "Double bottom",
    "side": "bullish",
    "confidence": "possible",
-   "note": "two lows near 4231.50 with a bounce between",
+   "note": "two lows near 13198.00 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
-   "tk": "DATAPATTNS",
-   "pattern": "Double bottom",
-   "side": "bullish",
+   "tk": "CROMPTON",
+   "pattern": "Double top",
+   "side": "bearish",
    "confidence": "possible",
-   "note": "two lows near 4580.00 with a bounce between",
+   "note": "two highs near 208.60 with a dip between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -742,37 +612,17 @@
    "confidence": "possible",
    "note": "two highs near 129.64 with a dip between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
-   "tk": "ELECON",
+   "tk": "EIHOTEL",
    "pattern": "Double bottom",
    "side": "bullish",
    "confidence": "possible",
-   "note": "two lows near 441.05 with a bounce between",
+   "note": "two lows near 372.40 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "EMMVEE",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 256.00 with a bounce between",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "EXIDEIND",
-   "pattern": "Double top",
-   "side": "bearish",
-   "confidence": "possible",
-   "note": "two highs near 394.70 with a dip between",
-   "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -782,17 +632,7 @@
    "confidence": "possible",
    "note": "two lows near 342.30 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "FORCEMOT",
-   "pattern": "Double top",
-   "side": "bearish",
-   "confidence": "possible",
-   "note": "two highs near 24865.00 with a dip between",
-   "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -802,7 +642,7 @@
    "confidence": "possible",
    "note": "two lows near 24095.00 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -812,17 +652,7 @@
    "confidence": "possible",
    "note": "two lows near 94.88 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "GABRIEL",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 1463.20 with a bounce between",
-   "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -832,17 +662,7 @@
    "confidence": "possible",
    "note": "two lows near 212.61 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "HAL",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 5507.00 with a bounce between",
-   "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -852,17 +672,27 @@
    "confidence": "possible",
    "note": "two lows near 525.65 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
-   "tk": "INDGN",
+   "tk": "PCJEWELLER",
    "pattern": "Double bottom",
    "side": "bullish",
    "confidence": "possible",
-   "note": "two lows near 689.45 with a bounce between",
+   "note": "two lows near 13.52 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "HONASA",
+   "pattern": "Double top",
+   "side": "bearish",
+   "confidence": "possible",
+   "note": "two highs near 543.65 with a dip between",
+   "timeframe": "15m",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -872,27 +702,27 @@
    "confidence": "possible",
    "note": "two lows near 31.01 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
-   "tk": "IGIL",
+   "tk": "IREDA",
    "pattern": "Double top",
    "side": "bearish",
    "confidence": "possible",
-   "note": "two highs near 482.75 with a dip between",
+   "note": "two highs near 122.17 with a dip between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
-   "tk": "IGIL",
+   "tk": "INOXWIND",
    "pattern": "Double bottom",
    "side": "bullish",
    "confidence": "possible",
-   "note": "two lows near 462.15 with a bounce between",
+   "note": "two lows near 48.78 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -902,7 +732,7 @@
    "confidence": "possible",
    "note": "two highs near 496.05 with a dip between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -912,17 +742,17 @@
    "confidence": "possible",
    "note": "two highs near 331.90 with a dip between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
-   "tk": "J&KBANK",
-   "pattern": "Double top",
-   "side": "bearish",
+   "tk": "KARURVYSYA",
+   "pattern": "Double bottom",
+   "side": "bullish",
    "confidence": "possible",
-   "note": "two highs near 146.74 with a dip between",
+   "note": "two lows near 314.50 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -932,67 +762,37 @@
    "confidence": "possible",
    "note": "two lows near 310.20 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
-   "tk": "LINDEINDIA",
-   "pattern": "Double top",
-   "side": "bearish",
-   "confidence": "possible",
-   "note": "two highs near 6550.00 with a dip between",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "MAZDOCK",
+   "tk": "MEESHO",
    "pattern": "Double bottom",
    "side": "bullish",
    "confidence": "possible",
-   "note": "two lows near 1917.70 with a bounce between",
+   "note": "two lows near 257.20 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
-   "tk": "PTCIL",
+   "tk": "ONESOURCE",
    "pattern": "Double top",
    "side": "bearish",
    "confidence": "possible",
-   "note": "two highs near 23890.00 with a dip between",
+   "note": "two highs near 1406.20 with a dip between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
-   "tk": "PTCIL",
-   "pattern": "Inverse head and shoulders",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "neckline reclaimed at 23770.00",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "PFOCUS",
-   "pattern": "Double top",
-   "side": "bearish",
-   "confidence": "possible",
-   "note": "two highs near 239.95 with a dip between",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "PFOCUS",
+   "tk": "PARADEEP",
    "pattern": "Double bottom",
    "side": "bullish",
    "confidence": "possible",
-   "note": "two lows near 231.41 with a bounce between",
+   "note": "two lows near 147.40 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -1002,7 +802,7 @@
    "confidence": "possible",
    "note": "two lows near 148.70 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -1012,7 +812,7 @@
    "confidence": "possible",
    "note": "two highs near 250.70 with a dip between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -1022,17 +822,27 @@
    "confidence": "possible",
    "note": "two lows near 243.17 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
-   "tk": "RAINBOW",
-   "pattern": "Double bottom",
-   "side": "bullish",
+   "tk": "REDINGTON",
+   "pattern": "Double top",
+   "side": "bearish",
    "confidence": "possible",
-   "note": "two lows near 1325.00 with a bounce between",
+   "note": "two highs near 315.40 with a dip between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "SAMMAANCAP",
+   "pattern": "Double top",
+   "side": "bearish",
+   "confidence": "possible",
+   "note": "two highs near 129.26 with a dip between",
+   "timeframe": "15m",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -1042,7 +852,7 @@
    "confidence": "possible",
    "note": "two lows near 1121.70 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -1052,37 +862,57 @@
    "confidence": "possible",
    "note": "two lows near 879.00 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "SONACOMS",
+   "pattern": "Double top",
+   "side": "bearish",
+   "confidence": "possible",
+   "note": "two highs near 1007.10 with a dip between",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "SUNTV",
+   "pattern": "Double bottom",
+   "side": "bullish",
+   "confidence": "possible",
+   "note": "two lows near 595.35 with a bounce between",
+   "timeframe": "15m",
+   "date": "2026-12-14",
    "new": false
   },
   {
    "tk": "SWANCORP",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 255.00 with a bounce between",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "SYRMA",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 1653.00 with a bounce between",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "TATACHEM",
    "pattern": "Double top",
    "side": "bearish",
    "confidence": "possible",
-   "note": "two highs near 719.90 with a dip between",
+   "note": "two highs near 275.60 with a dip between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "SWIGGY",
+   "pattern": "Double bottom",
+   "side": "bullish",
+   "confidence": "possible",
+   "note": "two lows near 200.70 with a bounce between",
+   "timeframe": "15m",
+   "date": "2026-12-14",
+   "new": false
+  },
+  {
+   "tk": "SYNGENE",
+   "pattern": "Double top",
+   "side": "bearish",
+   "confidence": "possible",
+   "note": "two highs near 457.60 with a dip between",
+   "timeframe": "15m",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -1092,37 +922,17 @@
    "confidence": "possible",
    "note": "two lows near 3862.10 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
-   "tk": "TMCV",
+   "tk": "TRIDENT",
    "pattern": "Double bottom",
    "side": "bullish",
    "confidence": "possible",
-   "note": "two lows near 412.50 with a bounce between",
+   "note": "two lows near 27.08 with a bounce between",
    "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "TRITURBINE",
-   "pattern": "Double top",
-   "side": "bearish",
-   "confidence": "possible",
-   "note": "two highs near 474.75 with a dip between",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "UJJIVANSFB",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 51.21 with a bounce between",
-   "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   },
   {
@@ -1132,27 +942,7 @@
    "confidence": "possible",
    "note": "two highs near 193.86 with a dip between",
    "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "ZYDUSWELL",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 433.80 with a bounce between",
-   "timeframe": "15m",
-   "date": "2026-12-11",
-   "new": false
-  },
-  {
-   "tk": "V2RETAIL",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 139.96 with a bounce between",
-   "timeframe": "15m",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "new": false
   }
  ]
