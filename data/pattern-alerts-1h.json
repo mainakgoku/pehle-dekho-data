@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T10:43:25.464498Z",
+ "generated": "2026-12-24T10:50:19.501033Z",
  "timeframe": "1h",
  "label": "1-hour",
  "scanned": 520,
@@ -7,132 +7,192 @@
  "alerts": [
   {
    "tk": "BALKRISIND",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 2304.00 with a bounce between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": true
-  },
-  {
-   "tk": "CANFINHOME",
-   "pattern": "Head and shoulders",
-   "side": "bearish",
-   "confidence": "possible",
-   "note": "head 6.0% above the shoulders, neckline broken",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": true
-  },
-  {
-   "tk": "IDFCFIRSTB",
-   "pattern": "Double top",
-   "side": "bearish",
-   "confidence": "possible",
-   "note": "two highs near 81.05 with a dip between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": true
-  },
-  {
-   "tk": "LUPIN",
-   "pattern": "Head and shoulders",
-   "side": "bearish",
-   "confidence": "possible",
-   "note": "head 5.1% above the shoulders, neckline broken",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": true
-  },
-  {
-   "tk": "SAREGAMA",
-   "pattern": "Inverse head and shoulders",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "neckline reclaimed at 581.20",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": true
-  },
-  {
-   "tk": "SONACOMS",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 963.25 with a bounce between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": true
-  },
-  {
-   "tk": "3MINDIA",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 27100.00",
+   "note": "closed below the range low of 2267.60",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
+   "date": "2026-12-24",
+   "new": true
   },
   {
-   "tk": "AADHARHFC",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 402.80",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "AEGISLOG",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 1572.60",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "AFCONS",
+   "tk": "ZYDUSLIFE",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 188.69",
+   "note": "closed below the range low of 1314.10",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "ABDL",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 841.00",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
+   "date": "2026-12-24",
+   "new": true
   },
   {
    "tk": "ANANTRAJ",
-   "pattern": "Breakout above range",
+   "pattern": "Inverse head and shoulders",
    "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 420.50",
+   "confidence": "possible",
+   "note": "neckline reclaimed at 410.15",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
+   "date": "2026-12-24",
+   "new": true
   },
   {
-   "tk": "CARBORUNIV",
+   "tk": "TEJASNET",
+   "pattern": "Head and shoulders",
+   "side": "bearish",
+   "confidence": "possible",
+   "note": "head 6.3% above the shoulders, neckline broken",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": true
+  },
+  {
+   "tk": "APLAPOLLO",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 1026.10",
+   "note": "closed below the range low of 1602.00",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "BATAINDIA",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 583.20",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "BELRISE",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 293.24",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "BIKAJI",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 468.90",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "BIOCON",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 419.65",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "BOSCHLTD",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 2915.00",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "COFORGE",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 2180.60",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "COLPAL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1599.00",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "DOMS",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 2237.60",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "DEEPAKFERT",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1338.20",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "GVT&D",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 4048.60",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "GABRIEL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1413.60",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "GODREJCP",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 847.65",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "GRAPHITE",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 784.35",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "IRB",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 15.64",
+   "timeframe": "1h",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -140,119 +200,149 @@
    "pattern": "Breakout above range",
    "side": "bullish",
    "confidence": "fresh",
-   "note": "closed above the range high of 145.88",
+   "note": "closed above the range high of 146.50",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
-   "tk": "LTFOODS",
+   "tk": "JSWENERGY",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 409.85",
+   "note": "closed below the range low of 475.55",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
-   "tk": "M&M",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 3489.80",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "PAYTM",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 1669.00",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "PATANJALI",
+   "tk": "KFINTECH",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 297.00",
+   "note": "closed below the range low of 964.80",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
-   "tk": "PETRONET",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 337.55",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "PWL",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 147.41",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "POLYMED",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 1994.60",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "SJVN",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 67.57",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "SAILIFE",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 2215.20",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "UTKARSHBNK",
+   "tk": "MAXHEALTH",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 9.92",
+   "note": "closed below the range low of 1098.20",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
-   "tk": "ZFCVINDIA",
+   "tk": "MPHASIS",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 1931.60",
+   "note": "closed below the range low of 2270.70",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "SRF",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 2433.90",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "SHYAMMETL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1258.90",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "SUMICHEM",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 346.15",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "SPLPETRO",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 622.30",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "TIINDIA",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1986.30",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "UBL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1219.90",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "USHAMART",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 424.90",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "VBL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 419.90",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "VIJAYA",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 1605.90",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "VOLTAS",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1130.00",
+   "timeframe": "1h",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -262,7 +352,7 @@
    "confidence": "possible",
    "note": "two highs near 1264.50 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -272,7 +362,7 @@
    "confidence": "possible",
    "note": "two lows near 1225.70 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -282,7 +372,7 @@
    "confidence": "possible",
    "note": "two lows near 7459.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -292,7 +382,7 @@
    "confidence": "possible",
    "note": "two highs near 405.10 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -302,17 +392,7 @@
    "confidence": "possible",
    "note": "two highs near 1672.10 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "APLAPOLLO",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 1575.70 with a bounce between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -322,7 +402,7 @@
    "confidence": "possible",
    "note": "two lows near 552.65 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -332,7 +412,7 @@
    "confidence": "possible",
    "note": "two lows near 145.85 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -342,7 +422,7 @@
    "confidence": "possible",
    "note": "two lows near 153.22 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -352,7 +432,27 @@
    "confidence": "possible",
    "note": "two highs near 450.55 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "ADANIENSOL",
+   "pattern": "Double top",
+   "side": "bearish",
+   "confidence": "possible",
+   "note": "two highs near 1264.10 with a dip between",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "ADANIENSOL",
+   "pattern": "Double bottom",
+   "side": "bullish",
+   "confidence": "possible",
+   "note": "two lows near 1223.00 with a bounce between",
+   "timeframe": "1h",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -362,7 +462,7 @@
    "confidence": "possible",
    "note": "two lows near 34.31 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -370,9 +470,9 @@
    "pattern": "Double top",
    "side": "bearish",
    "confidence": "possible",
-   "note": "two highs near 1258.00 with a dip between",
+   "note": "two highs near 1262.90 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -382,7 +482,7 @@
    "confidence": "possible",
    "note": "two highs near 897.85 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -392,7 +492,7 @@
    "confidence": "possible",
    "note": "two lows near 703.70 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -402,7 +502,7 @@
    "confidence": "possible",
    "note": "two highs near 4464.40 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -412,17 +512,7 @@
    "confidence": "possible",
    "note": "two highs near 1396.50 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "AFCONS",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 198.65 with a bounce between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -432,7 +522,7 @@
    "confidence": "possible",
    "note": "two lows near 1450.90 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -442,7 +532,7 @@
    "confidence": "possible",
    "note": "two lows near 3262.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -452,7 +542,7 @@
    "confidence": "possible",
    "note": "two lows near 5241.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -462,7 +552,7 @@
    "confidence": "possible",
    "note": "two highs near 824.70 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -472,7 +562,7 @@
    "confidence": "possible",
    "note": "two lows near 700.85 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -482,7 +572,7 @@
    "confidence": "possible",
    "note": "two highs near 420.15 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -492,7 +582,7 @@
    "confidence": "possible",
    "note": "two lows near 409.25 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -502,7 +592,7 @@
    "confidence": "possible",
    "note": "two lows near 1023.30 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -512,7 +602,17 @@
    "confidence": "possible",
    "note": "two highs near 15474.00 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "APOLLOTYRE",
+   "pattern": "Double top",
+   "side": "bearish",
+   "confidence": "possible",
+   "note": "two highs near 439.95 with a dip between",
+   "timeframe": "1h",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -522,7 +622,7 @@
    "confidence": "possible",
    "note": "two lows near 443.85 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -532,7 +632,7 @@
    "confidence": "possible",
    "note": "two highs near 161.70 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -542,7 +642,7 @@
    "confidence": "possible",
    "note": "two lows near 2544.20 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -552,7 +652,7 @@
    "confidence": "possible",
    "note": "two highs near 881.45 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -562,7 +662,7 @@
    "confidence": "possible",
    "note": "two lows near 852.15 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -572,7 +672,7 @@
    "confidence": "possible",
    "note": "two lows near 1161.60 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -582,7 +682,7 @@
    "confidence": "possible",
    "note": "two lows near 2166.70 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -592,7 +692,7 @@
    "confidence": "possible",
    "note": "two lows near 4850.50 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -602,17 +702,7 @@
    "confidence": "possible",
    "note": "two lows near 521.10 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "BEML",
-   "pattern": "Double top",
-   "side": "bearish",
-   "confidence": "possible",
-   "note": "two highs near 2374.00 with a dip between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -622,27 +712,7 @@
    "confidence": "possible",
    "note": "two highs near 291.66 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "BAJAJ-AUTO",
-   "pattern": "Double top",
-   "side": "bearish",
-   "confidence": "possible",
-   "note": "two highs near 10872.00 with a dip between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "BAJAJ-AUTO",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 10493.00 with a bounce between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -652,7 +722,7 @@
    "confidence": "possible",
    "note": "two lows near 1806.40 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -662,7 +732,7 @@
    "confidence": "possible",
    "note": "two lows near 11688.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -672,7 +742,17 @@
    "confidence": "possible",
    "note": "two lows near 76.62 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "BALKRISIND",
+   "pattern": "Double bottom",
+   "side": "bullish",
+   "confidence": "possible",
+   "note": "two lows near 2304.00 with a bounce between",
+   "timeframe": "1h",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -682,7 +762,7 @@
    "confidence": "possible",
    "note": "two highs near 151.45 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -692,7 +772,7 @@
    "confidence": "possible",
    "note": "two highs near 302.00 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -700,9 +780,9 @@
    "pattern": "Double bottom",
    "side": "bullish",
    "confidence": "possible",
-   "note": "two lows near 286.10 with a bounce between",
+   "note": "two lows near 292.10 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -712,7 +792,7 @@
    "confidence": "possible",
    "note": "two highs near 14.96 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -722,7 +802,7 @@
    "confidence": "possible",
    "note": "two lows near 14.52 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -732,7 +812,7 @@
    "confidence": "possible",
    "note": "two lows near 78.14 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -742,17 +822,17 @@
    "confidence": "possible",
    "note": "two lows near 436.40 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
-   "tk": "BHARATFORG",
+   "tk": "BEL",
    "pattern": "Double bottom",
    "side": "bullish",
    "confidence": "possible",
-   "note": "two lows near 1915.40 with a bounce between",
+   "note": "two lows near 408.90 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -762,7 +842,7 @@
    "confidence": "possible",
    "note": "two lows near 439.50 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -772,7 +852,7 @@
    "confidence": "possible",
    "note": "two lows near 486.50 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -782,7 +862,17 @@
    "confidence": "possible",
    "note": "two lows near 272.20 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "BLUEDART",
+   "pattern": "Double top",
+   "side": "bearish",
+   "confidence": "possible",
+   "note": "two highs near 4563.50 with a dip between",
+   "timeframe": "1h",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -792,7 +882,7 @@
    "confidence": "possible",
    "note": "two lows near 1704.80 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -802,7 +892,7 @@
    "confidence": "possible",
    "note": "two lows near 11278.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -812,7 +902,7 @@
    "confidence": "possible",
    "note": "two highs near 161.30 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -822,7 +912,7 @@
    "confidence": "possible",
    "note": "two lows near 553.55 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -832,7 +922,7 @@
    "confidence": "possible",
    "note": "two highs near 795.35 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -842,7 +932,7 @@
    "confidence": "possible",
    "note": "two lows near 766.10 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -852,7 +942,7 @@
    "confidence": "possible",
    "note": "two highs near 820.45 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -862,7 +952,7 @@
    "confidence": "possible",
    "note": "two lows near 783.35 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -872,7 +962,7 @@
    "confidence": "possible",
    "note": "two lows near 124.55 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -882,7 +972,7 @@
    "confidence": "possible",
    "note": "two highs near 2110.50 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -892,7 +982,7 @@
    "confidence": "possible",
    "note": "two lows near 2026.50 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -902,7 +992,7 @@
    "confidence": "possible",
    "note": "two lows near 1058.50 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -912,7 +1002,7 @@
    "confidence": "possible",
    "note": "two highs near 2627.40 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -922,7 +1012,7 @@
    "confidence": "possible",
    "note": "two lows near 2492.90 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -932,7 +1022,7 @@
    "confidence": "possible",
    "note": "two lows near 3388.70 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -942,7 +1032,7 @@
    "confidence": "possible",
    "note": "two highs near 1405.00 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -952,7 +1042,7 @@
    "confidence": "possible",
    "note": "two lows near 1359.60 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -962,17 +1052,7 @@
    "confidence": "possible",
    "note": "two highs near 33.40 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "CHALET",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 871.40 with a bounce between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -982,7 +1062,7 @@
    "confidence": "possible",
    "note": "two lows near 1172.30 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -992,7 +1072,7 @@
    "confidence": "possible",
    "note": "two lows near 375.40 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1002,7 +1082,7 @@
    "confidence": "possible",
    "note": "two highs near 1444.00 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1012,7 +1092,7 @@
    "confidence": "possible",
    "note": "two lows near 1401.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1022,7 +1102,7 @@
    "confidence": "possible",
    "note": "two lows near 1517.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1032,7 +1112,7 @@
    "confidence": "possible",
    "note": "two highs near 196.18 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1042,7 +1122,7 @@
    "confidence": "possible",
    "note": "two lows near 189.49 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1052,7 +1132,7 @@
    "confidence": "possible",
    "note": "two highs near 644.50 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1062,7 +1142,7 @@
    "confidence": "possible",
    "note": "two lows near 1069.80 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1072,7 +1152,7 @@
    "confidence": "possible",
    "note": "two lows near 546.15 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1082,7 +1162,7 @@
    "confidence": "possible",
    "note": "two highs near 743.20 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1092,7 +1172,7 @@
    "confidence": "possible",
    "note": "two lows near 719.15 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1100,9 +1180,9 @@
    "pattern": "Double bottom",
    "side": "bullish",
    "confidence": "possible",
-   "note": "two lows near 586.30 with a bounce between",
+   "note": "two lows near 570.60 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1112,17 +1192,7 @@
    "confidence": "possible",
    "note": "two highs near 2099.00 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "COROMANDEL",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 2024.40 with a bounce between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1130,9 +1200,9 @@
    "pattern": "Double bottom",
    "side": "bullish",
    "confidence": "possible",
-   "note": "two lows near 13180.00 with a bounce between",
+   "note": "two lows near 13109.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1142,7 +1212,7 @@
    "confidence": "possible",
    "note": "two lows near 217.05 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1152,27 +1222,7 @@
    "confidence": "possible",
    "note": "two lows near 4178.30 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "CYIENT",
-   "pattern": "Double top",
-   "side": "bearish",
-   "confidence": "possible",
-   "note": "two highs near 1453.30 with a dip between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "CYIENT",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 1419.70 with a bounce between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1182,7 +1232,17 @@
    "confidence": "possible",
    "note": "two lows near 2396.20 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "DALBHARAT",
+   "pattern": "Double bottom",
+   "side": "bullish",
+   "confidence": "possible",
+   "note": "two lows near 1303.70 with a bounce between",
+   "timeframe": "1h",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1192,7 +1252,17 @@
    "confidence": "possible",
    "note": "two highs near 1421.70 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "DEEPAKNTR",
+   "pattern": "Double bottom",
+   "side": "bullish",
+   "confidence": "possible",
+   "note": "two lows near 1563.20 with a bounce between",
+   "timeframe": "1h",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1202,7 +1272,7 @@
    "confidence": "possible",
    "note": "two lows near 454.70 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1210,19 +1280,9 @@
    "pattern": "Double top",
    "side": "bearish",
    "confidence": "possible",
-   "note": "two highs near 128.36 with a dip between",
+   "note": "two highs near 127.99 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "DEVYANI",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 123.82 with a bounce between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1232,7 +1292,7 @@
    "confidence": "possible",
    "note": "two highs near 13000.00 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1242,7 +1302,7 @@
    "confidence": "possible",
    "note": "two lows near 349.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1252,7 +1312,17 @@
    "confidence": "possible",
    "note": "two highs near 433.50 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "EMAMILTD",
+   "pattern": "Double bottom",
+   "side": "bullish",
+   "confidence": "possible",
+   "note": "two lows near 396.35 with a bounce between",
+   "timeframe": "1h",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1262,7 +1332,7 @@
    "confidence": "possible",
    "note": "two highs near 2249.20 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1272,7 +1342,7 @@
    "confidence": "possible",
    "note": "two lows near 2210.10 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1282,7 +1352,7 @@
    "confidence": "possible",
    "note": "two highs near 225.80 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1292,17 +1362,7 @@
    "confidence": "possible",
    "note": "two lows near 242.15 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "ENDURANCE",
-   "pattern": "Double top",
-   "side": "bearish",
-   "confidence": "possible",
-   "note": "two highs near 3033.00 with a dip between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1312,17 +1372,7 @@
    "confidence": "possible",
    "note": "two lows near 2931.50 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "ENGINERSIN",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 298.90 with a bounce between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1332,7 +1382,7 @@
    "confidence": "possible",
    "note": "two highs near 1321.20 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1342,7 +1392,7 @@
    "confidence": "possible",
    "note": "two highs near 2471.10 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1350,9 +1400,19 @@
    "pattern": "Double bottom",
    "side": "bullish",
    "confidence": "possible",
-   "note": "two lows near 2459.60 with a bounce between",
+   "note": "two lows near 2364.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "ETERNAL",
+   "pattern": "Double top",
+   "side": "bearish",
+   "confidence": "possible",
+   "note": "two highs near 410.30 with a dip between",
+   "timeframe": "1h",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1362,7 +1422,7 @@
    "confidence": "possible",
    "note": "two lows near 61.14 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1372,7 +1432,7 @@
    "confidence": "possible",
    "note": "two highs near 299.55 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1382,7 +1442,7 @@
    "confidence": "possible",
    "note": "two highs near 365.00 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1392,7 +1452,7 @@
    "confidence": "possible",
    "note": "two highs near 26685.00 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1402,7 +1462,7 @@
    "confidence": "possible",
    "note": "two lows near 25230.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1412,7 +1472,7 @@
    "confidence": "possible",
    "note": "two lows near 4131.70 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1422,7 +1482,7 @@
    "confidence": "possible",
    "note": "two lows near 90.18 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1432,7 +1492,7 @@
    "confidence": "possible",
    "note": "two lows near 1478.10 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1442,7 +1502,7 @@
    "confidence": "possible",
    "note": "two lows near 534.40 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1452,27 +1512,7 @@
    "confidence": "possible",
    "note": "two highs near 2191.50 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "GLAND",
-   "pattern": "Double top",
-   "side": "bearish",
-   "confidence": "possible",
-   "note": "two highs near 3400.00 with a dip between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "GODIGIT",
-   "pattern": "Double top",
-   "side": "bearish",
-   "confidence": "possible",
-   "note": "two highs near 251.05 with a dip between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1482,7 +1522,7 @@
    "confidence": "possible",
    "note": "two highs near 213.30 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1492,7 +1532,7 @@
    "confidence": "possible",
    "note": "two lows near 1647.30 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1502,7 +1542,7 @@
    "confidence": "possible",
    "note": "two lows near 848.30 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1512,7 +1552,7 @@
    "confidence": "possible",
    "note": "two highs near 807.45 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1522,7 +1562,7 @@
    "confidence": "possible",
    "note": "two lows near 797.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1532,7 +1572,7 @@
    "confidence": "possible",
    "note": "two lows near 1382.80 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1540,9 +1580,9 @@
    "pattern": "Double top",
    "side": "bearish",
    "confidence": "possible",
-   "note": "two highs near 5615.50 with a dip between",
+   "note": "two highs near 5629.80 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1552,7 +1592,7 @@
    "confidence": "possible",
    "note": "two highs near 431.65 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1562,17 +1602,7 @@
    "confidence": "possible",
    "note": "two lows near 718.30 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "HDBFS",
-   "pattern": "Double top",
-   "side": "bearish",
-   "confidence": "possible",
-   "note": "two highs near 529.50 with a dip between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1582,7 +1612,7 @@
    "confidence": "possible",
    "note": "two lows near 2635.40 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1592,17 +1622,7 @@
    "confidence": "possible",
    "note": "two lows near 581.80 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "HFCL",
-   "pattern": "Double top",
-   "side": "bearish",
-   "confidence": "possible",
-   "note": "two highs near 184.00 with a dip between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1612,7 +1632,7 @@
    "confidence": "possible",
    "note": "two lows near 175.65 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1622,7 +1642,7 @@
    "confidence": "possible",
    "note": "two lows near 466.55 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1630,9 +1650,9 @@
    "pattern": "Double bottom",
    "side": "bullish",
    "confidence": "possible",
-   "note": "two lows near 380.75 with a bounce between",
+   "note": "two lows near 371.95 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1640,19 +1660,9 @@
    "pattern": "Double top",
    "side": "bearish",
    "confidence": "possible",
-   "note": "two highs near 27.35 with a dip between",
+   "note": "two highs near 25.50 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "PATELENG",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 25.94 with a bounce between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1662,7 +1672,7 @@
    "confidence": "possible",
    "note": "two lows near 30820.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1672,7 +1682,17 @@
    "confidence": "possible",
    "note": "two highs near 578.75 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "IDFCFIRSTB",
+   "pattern": "Double top",
+   "side": "bearish",
+   "confidence": "possible",
+   "note": "two highs near 81.05 with a dip between",
+   "timeframe": "1h",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1682,7 +1702,7 @@
    "confidence": "possible",
    "note": "two lows near 80.07 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1692,7 +1712,7 @@
    "confidence": "possible",
    "note": "two highs near 16.19 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1702,7 +1722,7 @@
    "confidence": "possible",
    "note": "two lows near 15.67 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1712,7 +1732,7 @@
    "confidence": "possible",
    "note": "two highs near 107.15 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1722,7 +1742,7 @@
    "confidence": "possible",
    "note": "two lows near 197.10 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1732,7 +1752,7 @@
    "confidence": "possible",
    "note": "two highs near 303.20 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1742,7 +1762,7 @@
    "confidence": "possible",
    "note": "two lows near 245.25 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1752,17 +1772,7 @@
    "confidence": "possible",
    "note": "two highs near 711.45 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "INDGN",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 679.95 with a bounce between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1772,7 +1782,7 @@
    "confidence": "possible",
    "note": "two lows near 260.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1782,7 +1792,7 @@
    "confidence": "possible",
    "note": "two lows near 890.90 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1792,7 +1802,7 @@
    "confidence": "possible",
    "note": "two highs near 77.42 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1802,7 +1812,7 @@
    "confidence": "possible",
    "note": "two lows near 75.99 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1812,7 +1822,7 @@
    "confidence": "possible",
    "note": "two lows near 1250.30 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1822,7 +1832,7 @@
    "confidence": "possible",
    "note": "two lows near 48.45 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1832,7 +1842,7 @@
    "confidence": "possible",
    "note": "two highs near 516.05 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1842,7 +1852,27 @@
    "confidence": "possible",
    "note": "two lows near 518.60 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "INDIGO",
+   "pattern": "Double top",
+   "side": "bearish",
+   "confidence": "possible",
+   "note": "two highs near 5503.00 with a dip between",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "INDIGO",
+   "pattern": "Double bottom",
+   "side": "bullish",
+   "confidence": "possible",
+   "note": "two lows near 5290.50 with a bounce between",
+   "timeframe": "1h",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1852,7 +1882,17 @@
    "confidence": "possible",
    "note": "two highs near 1524.90 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "IKS",
+   "pattern": "Double bottom",
+   "side": "bullish",
+   "confidence": "possible",
+   "note": "two lows near 1442.70 with a bounce between",
+   "timeframe": "1h",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1862,7 +1902,7 @@
    "confidence": "possible",
    "note": "two lows near 1819.20 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1872,7 +1912,7 @@
    "confidence": "possible",
    "note": "two lows near 251.50 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1882,7 +1922,7 @@
    "confidence": "possible",
    "note": "two highs near 328.20 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1892,7 +1932,7 @@
    "confidence": "possible",
    "note": "two highs near 147.35 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1900,9 +1940,9 @@
    "pattern": "Double bottom",
    "side": "bullish",
    "confidence": "possible",
-   "note": "two lows near 132.50 with a bounce between",
+   "note": "two lows near 129.59 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1912,7 +1952,7 @@
    "confidence": "possible",
    "note": "two highs near 234.44 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1922,7 +1962,7 @@
    "confidence": "possible",
    "note": "two lows near 227.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1932,7 +1972,7 @@
    "confidence": "possible",
    "note": "two lows near 418.50 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1942,7 +1982,7 @@
    "confidence": "possible",
    "note": "two highs near 1209.75 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1952,7 +1992,7 @@
    "confidence": "possible",
    "note": "two highs near 201.07 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1962,7 +2002,7 @@
    "confidence": "possible",
    "note": "two highs near 1183.00 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1972,7 +2012,7 @@
    "confidence": "possible",
    "note": "two highs near 1246.20 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1982,7 +2022,7 @@
    "confidence": "possible",
    "note": "two highs near 560.60 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -1992,7 +2032,7 @@
    "confidence": "possible",
    "note": "two lows near 532.70 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2000,9 +2040,9 @@
    "pattern": "Double bottom",
    "side": "bullish",
    "confidence": "possible",
-   "note": "two lows near 1276.00 with a bounce between",
+   "note": "two lows near 1286.90 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2012,7 +2052,7 @@
    "confidence": "possible",
    "note": "two highs near 726.20 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2022,7 +2062,7 @@
    "confidence": "possible",
    "note": "two lows near 683.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2030,9 +2070,9 @@
    "pattern": "Double top",
    "side": "bearish",
    "confidence": "possible",
-   "note": "two highs near 324.90 with a dip between",
+   "note": "two highs near 311.75 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2042,7 +2082,7 @@
    "confidence": "possible",
    "note": "two highs near 304.25 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2052,7 +2092,17 @@
    "confidence": "possible",
    "note": "two lows near 295.15 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "KIRLOSENG",
+   "pattern": "Double bottom",
+   "side": "bullish",
+   "confidence": "possible",
+   "note": "two lows near 1633.30 with a bounce between",
+   "timeframe": "1h",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2062,17 +2112,7 @@
    "confidence": "possible",
    "note": "two highs near 766.20 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "LTF",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 261.95 with a bounce between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2080,9 +2120,9 @@
    "pattern": "Double top",
    "side": "bearish",
    "confidence": "possible",
-   "note": "two highs near 431.55 with a dip between",
+   "note": "two highs near 437.80 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2092,7 +2132,7 @@
    "confidence": "possible",
    "note": "two lows near 4331.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2102,7 +2142,7 @@
    "confidence": "possible",
    "note": "two highs near 183.00 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2112,27 +2152,7 @@
    "confidence": "possible",
    "note": "two lows near 188.74 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "RCF",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 99.83 with a bounce between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "RTNINDIA",
-   "pattern": "Double top",
-   "side": "bearish",
-   "confidence": "possible",
-   "note": "two highs near 23.39 with a dip between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2142,7 +2162,7 @@
    "confidence": "possible",
    "note": "two lows near 344.65 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2152,7 +2172,17 @@
    "confidence": "possible",
    "note": "two highs near 777.85 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "THELEELA",
+   "pattern": "Double bottom",
+   "side": "bullish",
+   "confidence": "possible",
+   "note": "two lows near 744.25 with a bounce between",
+   "timeframe": "1h",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2162,7 +2192,7 @@
    "confidence": "possible",
    "note": "two lows near 707.50 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2172,7 +2202,7 @@
    "confidence": "possible",
    "note": "two lows near 6279.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2182,7 +2212,7 @@
    "confidence": "possible",
    "note": "two highs near 1589.50 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2192,7 +2222,7 @@
    "confidence": "possible",
    "note": "two lows near 1502.50 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2202,7 +2232,27 @@
    "confidence": "possible",
    "note": "two lows near 2165.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "LUPIN",
+   "pattern": "Head and shoulders",
+   "side": "bearish",
+   "confidence": "possible",
+   "note": "head 5.1% above the shoulders, neckline broken",
+   "timeframe": "1h",
+   "date": "2026-12-24",
+   "new": false
+  },
+  {
+   "tk": "M&MFIN",
+   "pattern": "Double top",
+   "side": "bearish",
+   "confidence": "possible",
+   "note": "two highs near 257.50 with a dip between",
+   "timeframe": "1h",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2212,7 +2262,7 @@
    "confidence": "possible",
    "note": "two lows near 265.25 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2222,7 +2272,7 @@
    "confidence": "possible",
    "note": "two lows near 3424.80 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2232,7 +2282,7 @@
    "confidence": "possible",
    "note": "two lows near 148.48 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2242,7 +2292,7 @@
    "confidence": "possible",
    "note": "two highs near 1448.00 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2252,7 +2302,7 @@
    "confidence": "possible",
    "note": "two highs near 1121.50 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2262,7 +2312,7 @@
    "confidence": "possible",
    "note": "two lows near 1865.50 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2272,7 +2322,7 @@
    "confidence": "possible",
    "note": "two highs near 271.60 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2282,7 +2332,7 @@
    "confidence": "possible",
    "note": "two lows near 262.70 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2292,17 +2342,7 @@
    "confidence": "possible",
    "note": "two highs near 829.40 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "MPHASIS",
-   "pattern": "Double top",
-   "side": "bearish",
-   "confidence": "possible",
-   "note": "two highs near 2519.50 with a dip between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2312,17 +2352,7 @@
    "confidence": "possible",
    "note": "two highs near 4049.40 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "MCX",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 3967.30 with a bounce between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2332,7 +2362,7 @@
    "confidence": "possible",
    "note": "two highs near 2529.30 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2342,17 +2372,7 @@
    "confidence": "possible",
    "note": "two highs near 878.45 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "NATCOPHARM",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 819.50 with a bounce between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2362,7 +2382,7 @@
    "confidence": "possible",
    "note": "two highs near 72.57 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2372,7 +2392,7 @@
    "confidence": "possible",
    "note": "two highs near 113.84 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2382,7 +2402,7 @@
    "confidence": "possible",
    "note": "two highs near 222.01 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2392,7 +2412,7 @@
    "confidence": "possible",
    "note": "two lows near 215.62 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2402,7 +2422,7 @@
    "confidence": "possible",
    "note": "two lows near 22660.00 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2412,7 +2432,7 @@
    "confidence": "possible",
    "note": "two lows near 1012.75 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2422,7 +2442,7 @@
    "confidence": "possible",
    "note": "two highs near 1793.20 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2432,7 +2452,7 @@
    "confidence": "possible",
    "note": "two lows near 1723.10 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2442,7 +2462,7 @@
    "confidence": "possible",
    "note": "two highs near 337.20 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2452,7 +2472,7 @@
    "confidence": "possible",
    "note": "two lows near 325.15 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2462,7 +2482,7 @@
    "confidence": "possible",
    "note": "two lows near 1795.40 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2472,7 +2492,7 @@
    "confidence": "possible",
    "note": "two highs near 30.52 with a dip between",
    "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   },
   {
@@ -2482,27 +2502,7 @@
    "confidence": "possible",
    "note": "two lows near 29.15 with a bounce between",
    "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "PAYTM",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 1611.40 with a bounce between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
-   "new": false
-  },
-  {
-   "tk": "ONESOURCE",
-   "pattern": "Double bottom",
-   "side": "bullish",
-   "confidence": "possible",
-   "note": "two lows near 1346.00 with a bounce between",
-   "timeframe": "1h",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "new": false
   }
  ]
