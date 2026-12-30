@@ -1,18 +1,98 @@
 {
- "generated": "2026-12-29T11:36:11.076652Z",
+ "generated": "2026-12-30T11:08:55.898049Z",
  "timeframe": "4h",
  "label": "4-hour",
  "scanned": 520,
  "failed": 5,
  "alerts": [
   {
-   "tk": "360ONE",
+   "tk": "ANGELONE",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 377.20",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": true
+  },
+  {
+   "tk": "DLF",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 776.15",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": true
+  },
+  {
+   "tk": "HEROMOTOCO",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 5208.50",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": true
+  },
+  {
+   "tk": "JSWSTEEL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1294.50",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": true
+  },
+  {
+   "tk": "KOTAKBANK",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 509.65",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": true
+  },
+  {
+   "tk": "TBOTEK",
    "pattern": "Breakout above range",
    "side": "bullish",
    "confidence": "fresh",
-   "note": "closed above the range high of 1283.00",
+   "note": "closed above the range high of 1566.80",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": true
+  },
+  {
+   "tk": "3MINDIA",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 26745.00",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "AIAENG",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 3093.30",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "APLAPOLLO",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1558.10",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -20,9 +100,49 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 139.10",
+   "note": "closed below the range low of 131.60",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "AWL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 152.56",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "AADHARHFC",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 393.30",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "AARTIIND",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 437.15",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "ADANIENSOL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1230.50",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -30,9 +150,29 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 2250.20",
+   "note": "closed below the range low of 2248.30",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "ADANIGREEN",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1042.40",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "ADANIPOWER",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 184.76",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -40,9 +180,39 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 484.00",
+   "note": "closed below the range low of 452.00",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "ABCAPITAL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 399.40",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "BANCOINDIA",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 682.00",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "CPPLUS",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 4527.50",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -50,9 +220,9 @@
    "pattern": "Breakout above range",
    "side": "bullish",
    "confidence": "fresh",
-   "note": "closed above the range high of 1578.20",
+   "note": "closed above the range high of 1586.60",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -60,9 +230,19 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 182.85",
+   "note": "closed below the range low of 172.59",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "AMBER",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 6128.00",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -70,9 +250,29 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 1320.00",
+   "note": "closed below the range low of 1308.70",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "APARINDS",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 14053.00",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "ASAHIINDIA",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1138.30",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -80,9 +280,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 138.09",
+   "note": "closed below the range low of 135.58",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -90,19 +290,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 4806.00",
+   "note": "closed below the range low of 4754.50",
    "timeframe": "4h",
-   "date": "2026-12-29",
-   "new": false
-  },
-  {
-   "tk": "AUROPHARMA",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 1948.40",
-   "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -110,29 +300,39 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 495.60",
+   "note": "closed below the range low of 494.00",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "BANDHANBNK",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
+   "tk": "BAJFINANCE",
+   "pattern": "Breakout above range",
+   "side": "bullish",
    "confidence": "fresh",
-   "note": "closed below the range low of 145.57",
+   "note": "closed above the range high of 1104.60",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "BANKINDIA",
+   "tk": "BALKRISIND",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 158.90",
+   "note": "closed below the range low of 2241.00",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "HCC",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 13.77",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -140,9 +340,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 579.90",
+   "note": "closed below the range low of 576.30",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -150,29 +350,29 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 422.75",
+   "note": "closed below the range low of 416.85",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "BDL",
+   "tk": "BHARATFORG",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 1074.70",
+   "note": "closed below the range low of 1786.50",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "BEL",
+   "tk": "BHARTIHEXA",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 401.40",
+   "note": "closed below the range low of 1460.00",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -180,9 +380,39 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 468.90",
+   "note": "closed below the range low of 466.40",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "GROWW",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 246.50",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "BIOCON",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 433.50",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "BLUESTARCO",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1614.70",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -190,9 +420,39 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 1182.00",
+   "note": "closed below the range low of 1169.80",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "BRIGADE",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 535.10",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "BRITANNIA",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 4637.80",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "CCL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 925.60",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -200,9 +460,69 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 123.50",
+   "note": "closed below the range low of 123.44",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "CGPOWER",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 750.95",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "CRISIL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 3839.50",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "CANFINHOME",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 741.60",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "CANHLIFE",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 118.71",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "CARBORUNIV",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1015.40",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "CASTROLIND",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 188.98",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -210,19 +530,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 1340.00",
+   "note": "closed below the range low of 1328.70",
    "timeframe": "4h",
-   "date": "2026-12-29",
-   "new": false
-  },
-  {
-   "tk": "CHALET",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 945.15",
-   "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -230,9 +540,19 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 333.60",
+   "note": "closed below the range low of 323.50",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "CHOICEIN",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 364.20",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -240,19 +560,79 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 1345.30",
+   "note": "closed below the range low of 1323.40",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "CRAFTSMAN",
-   "pattern": "Breakout above range",
-   "side": "bullish",
+   "tk": "CAMS",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
    "confidence": "fresh",
-   "note": "closed above the range high of 13575.00",
+   "note": "closed below the range low of 696.85",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "CONCORDBIO",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 545.25",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "CONCOR",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 388.50",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "CREDITACC",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 867.75",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "CUMMINSIND",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 4142.40",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "DCMSHRIRAM",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 790.40",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "DOMS",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 2059.00",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -260,9 +640,19 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 377.05",
+   "note": "closed below the range low of 366.75",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "DEVYANI",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 117.40",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -270,19 +660,9 @@
    "pattern": "Breakout above range",
    "side": "bullish",
    "confidence": "fresh",
-   "note": "closed above the range high of 13234.00",
+   "note": "closed above the range high of 13220.00",
    "timeframe": "4h",
-   "date": "2026-12-29",
-   "new": false
-  },
-  {
-   "tk": "DIXON",
-   "pattern": "Breakdown below range",
-   "side": "bearish",
-   "confidence": "fresh",
-   "note": "closed below the range low of 12228.00",
-   "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -290,9 +670,19 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 614.65",
+   "note": "closed below the range low of 608.55",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "EIHOTEL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 346.85",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -300,19 +690,19 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 409.50",
+   "note": "closed below the range low of 398.80",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "EMAMILTD",
-   "pattern": "Breakout above range",
-   "side": "bullish",
+   "tk": "ELGIEQUIP",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
    "confidence": "fresh",
-   "note": "closed above the range high of 426.15",
+   "note": "closed below the range low of 532.20",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -320,39 +710,59 @@
    "pattern": "Breakout above range",
    "side": "bullish",
    "confidence": "fresh",
-   "note": "closed above the range high of 3025.70",
+   "note": "closed above the range high of 3070.60",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "NFL",
+   "tk": "ETERNAL",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 413.15",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "FACT",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 61.14",
+   "note": "closed below the range low of 772.00",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "FORCEMOT",
-   "pattern": "Breakout above range",
-   "side": "bullish",
+   "tk": "FINCABLES",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
    "confidence": "fresh",
-   "note": "closed above the range high of 26875.00",
+   "note": "closed below the range low of 994.50",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "FORTIS",
+   "tk": "GVT&D",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 3957.80",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "GABRIEL",
    "pattern": "Breakout above range",
    "side": "bullish",
    "confidence": "fresh",
-   "note": "closed above the range high of 915.90",
+   "note": "closed above the range high of 1528.90",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -360,9 +770,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 526.00",
+   "note": "closed below the range low of 518.25",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -370,9 +780,19 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 318.55",
+   "note": "closed below the range low of 316.55",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "GLENMARK",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 3335.70",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -380,39 +800,49 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 204.20",
+   "note": "closed below the range low of 203.89",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "GODFRYPHLP",
+   "tk": "GODREJIND",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 1592.10",
+   "note": "closed below the range low of 1030.50",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "GODREJCP",
+   "tk": "GRANULES",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 838.95",
+   "note": "closed below the range low of 823.15",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "GODREJPROP",
+   "tk": "GMDCLTD",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 1743.40",
+   "note": "closed below the range low of 415.70",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "HBLENGINE",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 758.25",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -420,9 +850,39 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 493.80",
+   "note": "closed below the range low of 481.10",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "HDFCBANK",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 836.40",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "HFCL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 170.48",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "HEXT",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 456.90",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -430,9 +890,19 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 902.10",
+   "note": "closed below the range low of 881.65",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "HAL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 5401.50",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -440,19 +910,69 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 371.30",
+   "note": "closed below the range low of 351.00",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "HINDZINC",
+   "tk": "HINDUNILVR",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 523.75",
+   "note": "closed below the range low of 2122.70",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "PATELENG",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 24.26",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "PCJEWELLER",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 12.28",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "POWERINDIA",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 29505.00",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "HONAUT",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 27525.00",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "IDBI",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 70.82",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -460,9 +980,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 49.07",
+   "note": "closed below the range low of 46.72",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -470,9 +990,29 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 15.54",
+   "note": "closed below the range low of 15.37",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "IRCON",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 101.80",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "ITC",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 294.65",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -480,19 +1020,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 241.05",
+   "note": "closed below the range low of 233.05",
    "timeframe": "4h",
-   "date": "2026-12-29",
-   "new": false
-  },
-  {
-   "tk": "INDGN",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 718.50",
-   "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -500,9 +1030,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 249.35",
+   "note": "closed below the range low of 244.95",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -510,9 +1040,19 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 1432.90",
+   "note": "closed below the range low of 1422.80",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "INDIANB",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 838.45",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -520,19 +1060,19 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 106.79",
+   "note": "closed below the range low of 105.85",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "IRFC",
+   "tk": "IGL",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 75.48",
+   "note": "closed below the range low of 145.11",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -540,9 +1080,19 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 1149.20",
+   "note": "closed below the range low of 1141.20",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "INOXWIND",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 48.20",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -550,9 +1100,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 468.35",
+   "note": "closed below the range low of 464.50",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -560,19 +1110,59 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 335.55",
+   "note": "closed below the range low of 333.75",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "JAINREC",
-   "pattern": "Breakout above range",
-   "side": "bullish",
+   "tk": "JSWDULUX",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
    "confidence": "fresh",
-   "note": "closed above the range high of 303.00",
+   "note": "closed below the range low of 250.75",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "JPPOWER",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 10.50",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "JINDALSAW",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 218.57",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "JINDALSTEL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1077.00",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "JIOFIN",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 200.64",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -580,19 +1170,79 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 194.40",
+   "note": "closed below the range low of 191.38",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "LTM",
+   "tk": "KEI",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 4103.20",
+   "note": "closed below the range low of 3460.70",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "KAJARIACER",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1103.60",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "KARURVYSYA",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 302.45",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "KAYNES",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 2346.00",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "KIRLOSENG",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1553.00",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "LTF",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 257.50",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "LTFOODS",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 403.65",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -600,9 +1250,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 176.60",
+   "note": "closed below the range low of 164.37",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -610,9 +1260,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 96.50",
+   "note": "closed below the range low of 93.99",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -620,9 +1270,59 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 187.87",
+   "note": "closed below the range low of 175.81",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "SENCO",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 266.90",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "LENSKART",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 731.95",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "LICI",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 399.35",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "LINDEINDIA",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 6028.00",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "LLOYDSME",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1491.60",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -630,9 +1330,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 147.30",
+   "note": "closed below the range low of 142.79",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -640,19 +1340,19 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 13066.00",
+   "note": "closed below the range low of 12934.00",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "MOTILALOFS",
-   "pattern": "Breakout above range",
-   "side": "bullish",
+   "tk": "MAZDOCK",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
    "confidence": "fresh",
-   "note": "closed above the range high of 1316.50",
+   "note": "closed below the range low of 1843.20",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -660,9 +1360,19 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 2259.80",
+   "note": "closed below the range low of 2256.90",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "MUTHOOTFIN",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 2422.70",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -670,19 +1380,39 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 70.78",
+   "note": "closed below the range low of 70.25",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "NSLNISP",
+   "tk": "NCC",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 34.42",
+   "note": "closed below the range low of 108.89",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "NLCINDIA",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 215.62",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "NMDC",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 63.09",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -690,19 +1420,19 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 78.33",
+   "note": "closed below the range low of 76.82",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "NH",
+   "tk": "NTPC",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 1922.40",
+   "note": "closed below the range low of 313.45",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -710,9 +1440,29 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 289.75",
+   "note": "closed below the range low of 274.70",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "NAVA",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 505.90",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "NETWEB",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 3942.00",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -720,19 +1470,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 361.70",
+   "note": "closed below the range low of 341.20",
    "timeframe": "4h",
-   "date": "2026-12-29",
-   "new": false
-  },
-  {
-   "tk": "NIVABUPA",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 75.49",
-   "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -740,19 +1480,19 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 1704.50",
+   "note": "closed below the range low of 1700.80",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "OFSS",
+   "tk": "OLAELEC",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 9139.00",
+   "note": "closed below the range low of 27.67",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -760,29 +1500,49 @@
    "pattern": "Breakout above range",
    "side": "bullish",
    "confidence": "fresh",
-   "note": "closed above the range high of 1245.80",
+   "note": "closed above the range high of 1261.40",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "PIIND",
+   "tk": "PCBL",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 1275.30",
+   "note": "closed below the range low of 235.00",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "PVRINOX",
+   "tk": "PGEL",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 1586.70",
+   "note": "closed below the range low of 532.80",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "PATANJALI",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 239.95",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "PFIZER",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 3629.90",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -790,9 +1550,59 @@
    "pattern": "Breakout above range",
    "side": "bullish",
    "confidence": "fresh",
-   "note": "closed above the range high of 2358.50",
+   "note": "closed above the range high of 2399.10",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "POLYCAB",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 6873.00",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "POWERGRID",
+   "pattern": "Breakout above range",
+   "side": "bullish",
+   "confidence": "fresh",
+   "note": "closed above the range high of 272.70",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "PREMIERENE",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 688.70",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "RVNL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 173.15",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "RAILTEL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 210.36",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -800,9 +1610,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 15.08",
+   "note": "closed below the range low of 14.48",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -810,29 +1620,59 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 531.75",
+   "note": "closed below the range low of 529.45",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "SHYAMMETL",
+   "tk": "SARDAEN",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 1247.30",
+   "note": "closed below the range low of 444.15",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "SIGNATURE",
+   "tk": "SAREGAMA",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 802.70",
+   "note": "closed below the range low of 541.95",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "SCHAEFFLER",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 3645.80",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "SCHNEIDER",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1010.10",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "SHRIRAMFIN",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 833.25",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -840,9 +1680,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 1188.80",
+   "note": "closed below the range low of 1184.10",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -850,9 +1690,9 @@
    "pattern": "Breakout above range",
    "side": "bullish",
    "confidence": "fresh",
-   "note": "closed above the range high of 1006.35",
+   "note": "closed above the range high of 1021.05",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -860,29 +1700,19 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 207.24",
+   "note": "closed below the range low of 193.56",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "STARHEALTH",
-   "pattern": "Breakout above range",
-   "side": "bullish",
-   "confidence": "fresh",
-   "note": "closed above the range high of 648.75",
-   "timeframe": "4h",
-   "date": "2026-12-29",
-   "new": false
-  },
-  {
-   "tk": "SUMICHEM",
+   "tk": "SAIL",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 334.80",
+   "note": "closed below the range low of 143.44",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -890,29 +1720,69 @@
    "pattern": "Breakout above range",
    "side": "bullish",
    "confidence": "fresh",
-   "note": "closed above the range high of 2166.20",
+   "note": "closed above the range high of 2168.50",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "SUNTV",
+   "tk": "SUPREMEIND",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 551.45",
+   "note": "closed below the range low of 2896.60",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "TATACAP",
+   "tk": "SYRMA",
    "pattern": "Breakout above range",
    "side": "bullish",
    "confidence": "fresh",
-   "note": "closed above the range high of 343.10",
+   "note": "closed above the range high of 1708.00",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "TATACHEM",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 629.65",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "TATACOMM",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1654.20",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "TCS",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 2460.00",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "TATACONSUM",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1078.50",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -920,9 +1790,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 570.80",
+   "note": "closed below the range low of 566.20",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -930,9 +1800,39 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 248.15",
+   "note": "closed below the range low of 245.60",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "TATASTEEL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 156.30",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "TATATECH",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 639.75",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "TTML",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 28.30",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -940,9 +1840,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 134.76",
+   "note": "closed below the range low of 133.69",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -950,39 +1850,59 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 698.75",
+   "note": "closed below the range low of 695.00",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "THERMAX",
+   "tk": "TITAGARH",
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 2652.90",
+   "note": "closed below the range low of 699.30",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "TIMKEN",
-   "pattern": "Breakout above range",
-   "side": "bullish",
+   "tk": "TARIL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
    "confidence": "fresh",
-   "note": "closed above the range high of 3260.00",
+   "note": "closed below the range low of 257.10",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
-   "tk": "TORNTPOWER",
-   "pattern": "Breakout above range",
-   "side": "bullish",
+   "tk": "TRAVELFOOD",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
    "confidence": "fresh",
-   "note": "closed above the range high of 1197.40",
+   "note": "closed below the range low of 1059.20",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "TRIDENT",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 23.96",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "TIINDIA",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1974.70",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -990,9 +1910,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 22.24",
+   "note": "closed below the range low of 21.77",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -1000,9 +1920,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 481.00",
+   "note": "closed below the range low of 468.45",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -1010,9 +1930,29 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 805.00",
+   "note": "closed below the range low of 804.15",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "UBL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1213.50",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "UNITDSPR",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1313.10",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -1020,9 +1960,49 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 9.72",
+   "note": "closed below the range low of 9.25",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "VTL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 492.80",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "VBL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 411.00",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "VEDL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 218.48",
+   "timeframe": "4h",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "VIJAYA",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1533.00",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -1030,9 +2010,19 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 10.62",
+   "note": "closed below the range low of 10.00",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "VOLTAS",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 1134.00",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -1040,9 +2030,19 @@
    "pattern": "Breakout above range",
    "side": "bullish",
    "confidence": "fresh",
-   "note": "closed above the range high of 21.20",
+   "note": "closed above the range high of 21.19",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
+   "new": false
+  },
+  {
+   "tk": "ZEEL",
+   "pattern": "Breakdown below range",
+   "side": "bearish",
+   "confidence": "fresh",
+   "note": "closed below the range low of 54.36",
+   "timeframe": "4h",
+   "date": "2026-12-30",
    "new": false
   },
   {
@@ -1050,9 +2050,9 @@
    "pattern": "Breakdown below range",
    "side": "bearish",
    "confidence": "fresh",
-   "note": "closed below the range low of 117.50",
+   "note": "closed below the range low of 116.00",
    "timeframe": "4h",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "new": false
   }
  ]
